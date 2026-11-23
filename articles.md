@@ -30,7 +30,7 @@ schema:
       about: { "@id": "https://sonukapoor.com/#person" }
     - "@type": "ItemList"
       "@id": "https://sonukapoor.com/articles/#itemlist"
-      numberOfItems: 46
+      numberOfItems: 47
       itemListElement:
         - "@type": "ListItem"
           position: 1
@@ -460,6 +460,14 @@ schema:
             author: { "@id": "https://sonukapoor.com/#person" }
             publisher: { "@type": "Organization", name: "CODE Magazine" }
             url: "https://www.codemag.com/Article/2612031/Building-Team-Level-AI-Coding-Guidelines"
+        - "@type": "ListItem"
+          position: 47
+          item:
+            "@type": "Article"
+            headline: "Your unit tests are paying an unnecessary DOM tax"
+            author: { "@id": "https://sonukapoor.com/#person" }
+            publisher: { "@type": "Organization", name: "InfoWorld" }
+            url: "https://www.infoworld.com/article/4251136/your-unit-tests-are-paying-an-unnecessary-dom-tax.html"
 ---
 
 <p class="muted">
@@ -467,6 +475,23 @@ schema:
 </p>
 
 <div class="cards">
+
+<div class="card">
+    <h3>Your unit tests are paying an unnecessary DOM tax</h3>
+    <img src="/images/media/infoworld-white.svg" class="publisher-logo" alt="Publisher: InfoWorld">
+    <p class="card-desc">
+      This article examines how simulated DOMs and per-file isolation slow JavaScript component tests. It benchmarks warpdom, a faster test environment for Vitest and Jest designed to preserve jsdom behavior.
+    </p>
+    <div class="card-actions">
+      <a
+        href="https://www.infoworld.com/article/4251136/your-unit-tests-are-paying-an-unnecessary-dom-tax.html"
+        target="_blank"
+        rel="noopener"
+      >
+        Read →
+      </a>
+    </div>
+  </div>
 
 <div class="card">
     <h3>Building Team-Level AI Coding Guidelines</h3>
