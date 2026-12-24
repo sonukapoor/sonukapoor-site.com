@@ -183,18 +183,21 @@ schema:
     <div class="kickers" style="margin-top:.5rem">
       <span class="badge">Security Education</span>
       <span class="badge">Hands-on Labs</span>
+      <span class="badge">Video Series</span>
       <span class="badge">MIT Licensed</span>
     </div>
 
     <h3>Highlights</h3>
     <ul>
-      <li>Lessons cover dependency vulnerabilities, AI-assisted remediation, CI security gates, browser security, access control, safe configuration, and password storage.</li>
+      <li>Thirteen exercises cover dependency vulnerabilities, AI-assisted remediation, CI security gates, browser security, access control, security misconfiguration, password storage, insecure design, authentication, software integrity, security logging and alerting, and failing safely when a scan does not finish.</li>
+      <li>Every exercise has a full video walkthrough with chapters on YouTube, plus a short preview, published under CC BY 4.0.</li>
       <li>Includes runnable applications, worksheets, instructor guides, worked solutions, and grading rubrics.</li>
       <li>Student-only kits support course distribution, with five package-manager tracks for the dependency-security labs.</li>
     </ul>
 
-    <p>
+    <p style="display:flex;flex-wrap:wrap;gap:.6rem">
       <a class="btn" href="https://sonukapoor.github.io/cve-lite-classroom/" target="_blank" rel="noopener">Explore the Classroom</a>
+      <a class="btn secondary" href="https://www.youtube.com/playlist?list=PLB4iMeqxVKQ4" target="_blank" rel="noopener">Watch the Videos</a>
       <a class="btn secondary" href="https://github.com/sonukapoor/cve-lite-classroom" target="_blank" rel="noopener">Visit Repository</a>
     </p>
   </section>

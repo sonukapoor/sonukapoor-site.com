@@ -95,7 +95,7 @@ schema:
     </div>
 
     <h3>Years</h3>
-    <p>2005–2010 · 2024–2026 (current)</p>
+    <p>2005–2010 · 2024–2027 (current)</p>
 
     <h3>Highlights</h3>
     <ul>

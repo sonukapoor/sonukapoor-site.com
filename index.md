@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Sonu Kapoor – Angular GDE, Microsoft MVP, Author & Enterprise Modernization Leader"
-description: "Official website of Sonu Kapoor — Google Developer Expert (Angular), 7× Microsoft MVP, author, and enterprise modernization leader. Co-author of Angular Typed Forms, core contributor to NGX-Layout, quoted and featured in major outlets."
+description: "Official website of Sonu Kapoor — Google Developer Expert (Angular), 8× Microsoft MVP, author, and enterprise modernization leader. Co-author of Angular Typed Forms, core contributor to NGX-Layout, quoted and featured in major outlets."
 permalink: /
 image: /images/og/home-og.png
 canonical_url: "https://sonukapoor.com/"
@@ -35,7 +35,7 @@ schema:
         - "https://sonukapoor.com/images/og/home.jpg"
         - "https://sonukapoor.com/media/sonu-kapoor-angular-fitc.png"
       jobTitle: "Senior Software Engineer; Angular Consultant; Author"
-      description: "Google Developer Expert (Angular), 7× Microsoft MVP, author, enterprise modernization leader."
+      description: "Google Developer Expert (Angular), 8× Microsoft MVP, author, enterprise modernization leader."
       alternateName:
         - "Sonu Kapoor (Angular GDE, MVP)"
       sameAs:
@@ -46,7 +46,7 @@ schema:
         - "https://medium.com/@sonukapoor"
       award:
         - "Google Developer Expert (Angular)"
-        - "Microsoft MVP (Developer Technologies), 2005–2010, 2024–2026"
+        - "Microsoft MVP (Developer Technologies), 2005–2010, 2024–2027"
       affiliation:
         - "@type": "Organization"
           name: "Microsoft Most Valueable Professional"
@@ -92,8 +92,8 @@ schema:
     <div>
       <h1 class="title">Sonu Kapoor - Global Technology Leader in Angular, AI & Enterprise Modernization</h1>
       <div class="kickers">
-        <span class="badge" title="Google Developer Expert"><a href='/awards'>2× GDE (Angular)</a></span>
-        <span class="badge" title="Microsoft Most Valuable Professional"><a href='/awards'>7× Microsoft MVP</a></span>
+        <span class="badge" title="Google Developer Expert"><a href='/awards'>3× GDE (Angular)</a></span>
+        <span class="badge" title="Microsoft Most Valuable Professional"><a href='/awards'>8× Microsoft MVP</a></span>
         <span class="badge" title="Author of two Apress books"><a href='/books'>Author</a></span>
         <span class="badge" title="Core contributor to NGX-Layout"><a href='/contributions'>Open-Source Leader</a></span>
       </div>
@@ -116,8 +116,8 @@ schema:
         <div class="impact">
           <div class="stat"><div class="num">20+ yrs</div><div class="muted">Experience</div></div>
           <div class="stat"><div class="num">3 books</div><div class="muted">Apress</div></div>
-          <div class="stat"><div class="num">30+ Articles</div><div class="muted">1M+ reads</div></div>
-          <div class="stat"><div class="num">10+ talks</div><div class="muted">Intl. stages</div></div>
+          <div class="stat"><div class="num">45+ Articles</div><div class="muted">1M+ reads</div></div>
+          <div class="stat"><div class="num">15+ talks</div><div class="muted">Intl. stages</div></div>
         </div>
       </div>
     </div>
@@ -129,7 +129,7 @@ schema:
     <p class="eyebrow">Open source security</p>
     <h2 id="cve-lite-feature-title">Creator of CVE Lite CLI, an OWASP Foundation Project</h2>
     <p class="muted">
-      CVE Lite CLI brings local-first JavaScript and TypeScript dependency vulnerability scanning into
+      CVE Lite CLI brings local-first JavaScript, TypeScript and Python dependency vulnerability scanning into
       developer workflows, with copy-and-run remediation guidance and coverage from CSO Online,
       Help Net Security, DevOps.com, and other security publications.
     </p>
@@ -142,7 +142,7 @@ schema:
   <div class="cve-lite-feature-aside">
     <img class="cve-lite-logo" src="/images/cve-lite-logo.png" alt="CVE Lite CLI" />
     <div class="cve-lite-feature-proof" aria-label="CVE Lite CLI press highlights">
-      <span>100,000+ npm downloads</span>
+      <span>290,000+ npm downloads</span>
       <span>
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor"/>
@@ -155,7 +155,7 @@ schema:
   </div>
   <p class="muted cve-lite-classroom-note">
     Also explore <a href="https://sonukapoor.github.io/cve-lite-classroom/" target="_blank" rel="noopener">CVE Lite Classroom</a>:
-    free, hands-on security lessons with working applications and teaching materials for instructors and students.
+    free, hands-on security lessons with working applications, <a href="https://www.youtube.com/playlist?list=PLB4iMeqxVKQ4" target="_blank" rel="noopener">video walkthroughs on YouTube</a>, and teaching materials for instructors and students.
   </p>
 </section>
 
@@ -252,7 +252,7 @@ schema:
             <path d="M6 3h12l1 6-7 12L5 9l1-6z" stroke="currentColor" stroke-width="1.6"/>
           </svg>
           <div>
-            <h3>2× Google Developer Expert (Angular)</h3>
+            <h3>3× Google Developer Expert (Angular)</h3>
             <p class="muted">One of only 11 collaborators worldwide invited by Google to shape Angular’s future.</p>
           </div>
         </div>
@@ -263,8 +263,8 @@ schema:
             <path d="M12 2l3 7h7l-5.7 4.1L18.9 21 12 16.9 5.1 21l2.6-7.9L2 9h7l3-7z" stroke="currentColor" stroke-width="1.4"></path>
           </svg>
           <div>
-            <h3>7× Microsoft MVP (Developer Technology)</h3>
-            <p class="muted">Awarded across two decades (2005–2010, 2024–2026) for sustained contributions to the global developer ecosystem.</p>
+            <h3>8× Microsoft MVP (Developer Technology)</h3>
+            <p class="muted">Awarded across two decades (2005–2010, 2024–2027) for sustained contributions to the global developer ecosystem.</p>
           </div>
         </div>
       </article>
@@ -277,7 +277,7 @@ schema:
     <div>
       <h2>Publications & Thought Leadership</h2>
       <p>
-        Author of multiple Apress books and 30+ articles with over <strong>1 million reads</strong>,
+        Author of multiple Apress books and 45+ articles with over <strong>1 million reads</strong>,
         featured by the official Angular team and quoted in leading outlets.
       </p>
       <ul>
@@ -309,10 +309,11 @@ schema:
       <article class="card">
         <h3>CVE Lite Classroom</h3>
         <p class="muted">
-          Free, open-source security lessons with working applications, guided repairs, and complete teaching materials for instructors and students.
+          Free, open-source security lessons with working applications, guided repairs, video walkthroughs, and complete teaching materials for instructors and students.
         </p>
         <p>
           <a href="https://sonukapoor.github.io/cve-lite-classroom/" target="_blank" rel="noopener">Explore the Classroom →</a>
+          · <a href="https://www.youtube.com/playlist?list=PLB4iMeqxVKQ4" target="_blank" rel="noopener">Watch the Videos →</a>
           · <a href="https://github.com/sonukapoor/cve-lite-classroom" target="_blank" rel="noopener">View Repository →</a>
         </p>
       </article>

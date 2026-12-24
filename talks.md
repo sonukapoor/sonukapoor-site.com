@@ -18,7 +18,7 @@ schema:
       about: { "@id": "https://sonukapoor.com/#person" }
     - "@type": "ItemList"
       "@id": "https://sonukapoor.com/talks/#itemlist"
-      numberOfItems: 14
+      numberOfItems: 15
       itemListElement:
         - "@type": "ListItem"
           position: 1
@@ -238,6 +238,17 @@ schema:
             publisher: { "@type": "Organization", name: "GitHub" }
             potentialAction: { "@type": "WatchAction", target: "https://www.youtube.com/watch?v=_Mmf3DLVuOQ" }
             about: { "@id": "https://sonukapoor.com/#person" }
+        - "@type": "ListItem"
+          position: 15
+          item:
+            "@type": "Event"
+            name: "The Form Is State: Angular Forms with Signals"
+            description: "FITC session on Angular's Signal Forms API: model-first forms, typed field access, validation, dynamic and cross-field logic, async checks, custom controls, and incremental adoption from Reactive Forms."
+            startDate: "2026-10-28"
+            eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode"
+            organizer: { "@type": "Organization", name: "FITC" }
+            performer: { "@id": "https://sonukapoor.com/#person" }
+            url: "https://fitc.ca/presentation/form-is-state/"
 ---
 
 <p class="muted">
@@ -245,6 +256,17 @@ schema:
 </p>
 
 <div class="cards">
+
+  <div class="card">
+    <h3>The Form Is State: Angular Forms with Signals | FITC 2026</h3>
+    <div class="card-meta">Event: FITC • Format: Conference Talk</div>
+    <p class="card-desc">
+      Forms often turn into state-management systems full of validation, conditional fields and event-driven plumbing. This session showed how Angular's stable Signal Forms API makes the data model the source of truth, with practical examples of typed fields, validation, dynamic and cross-field logic, async checks and custom controls, an honest comparison with Reactive Forms, and a path to adopt Signal Forms incrementally.
+    </p>
+    <div class="card-actions">
+      <a href="https://fitc.ca/presentation/form-is-state/" target="_blank" rel="noopener">Details →</a>
+    </div>
+  </div>
 
   <div class="card">
     <h3>Securing JavaScript Projects with CVE Lite CLI | GitHub Open Source Friday 2026</h3>

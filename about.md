@@ -4,7 +4,7 @@ title: "About Sonu Kapoor – Angular GDE, Microsoft MVP, Author"
 page_title: About Sonu Kapoor – Angular GDE, Microsoft MVP & Author
 permalink: /about/
 image: /images/og/about-og.png
-description: "About Sonu Kapoor — Google Developer Expert (Angular), 7× Microsoft MVP, author, speaker, and open-source contributor leading enterprise modernization and AI-powered development."
+description: "About Sonu Kapoor — Google Developer Expert (Angular), 8× Microsoft MVP, author, speaker, and open-source contributor leading enterprise modernization and AI-powered development."
 keywords:
   - Sonu Kapoor
   - About Sonu Kapoor
@@ -61,7 +61,7 @@ schema:
       url: "https://sonukapoor.com/"
       image: "https://sonukapoor.com/images/og/home.jpg"
       jobTitle: "Senior Software Engineer; Angular Consultant; Author"
-      description: "Google Developer Expert (Angular), 7× Microsoft MVP, author, and enterprise modernization leader; invited Angular Collaborator and co-author of Angular Typed Forms; creator of the OWASP CVE Lite CLI project."
+      description: "Google Developer Expert (Angular), 8× Microsoft MVP, author, and enterprise modernization leader; invited Angular Collaborator and co-author of Angular Typed Forms; creator of the OWASP CVE Lite CLI project."
       sameAs:
         - "https://www.linkedin.com/in/sonu-kapoor/"
         - "https://x.com/SonuKapoor1978"
@@ -78,7 +78,7 @@ schema:
           name: "Sigma Xi"
       award:
         - "Google Developer Expert (Angular)"
-        - "Microsoft MVP (Developer Technologies), 2005–2010, 2024–2026"
+        - "Microsoft MVP (Developer Technologies), 2005–2010, 2024–2027"
       knowsAbout:
         - "Angular Signals"
         - "Typed Forms"
@@ -128,11 +128,11 @@ Today, I split my time between **consulting with enterprises**, **writing books 
 
 After two decades building frontends for Citigroup, Sony Music Publishing, and Cisco, I found myself drawn to the layer underneath all of them: the dependencies that every modern application is assembled from. Most teams ship code they did not write and cannot easily audit, and the tools meant to help tend to hand you a list of problems rather than a way out of them.
 
-So I built one that does the opposite. **CVE Lite CLI** scans a project's lockfile, separates the issues you can fix yourself from the ones buried deep in the dependency tree, and gives you the exact command to run. It is now an **OWASP Lab Project**, has reached **100,000+ downloads**, and has drawn contributions from **66 developers** around the world.
+So I built one that does the opposite. **CVE Lite CLI** scans a project's lockfile, separates the issues you can fix yourself from the ones buried deep in the dependency tree, and gives you the exact command to run. It is now an **OWASP Lab Project**, has reached **290,000+ downloads**, and has drawn contributions from **130+ developers** around the world.
 
 It runs in production at the French government's interministerial digital service and at the Government of British Columbia, and in the CI pipelines of open source projects including SolidJS, whose creator added the integration to the framework himself. In September 2026, GitHub invited me onto **Open Source Friday** to demo it live.
 
-I’m also building [**CVE Lite Classroom**](https://sonukapoor.github.io/cve-lite-classroom/), a free, open-source teaching collection that connects security tooling with developer education. It gives instructors and students working applications, guided security repairs, worksheets, and worked solutions, covering dependency security as well as browser security, access control, safe configuration, and password storage. The [source and teaching materials](https://github.com/sonukapoor/cve-lite-classroom) are MIT licensed so educators can adapt them for their courses.
+I’m also building [**CVE Lite Classroom**](https://sonukapoor.github.io/cve-lite-classroom/), a free, open-source teaching collection that connects security tooling with developer education. It gives instructors and students working applications, guided security repairs, worksheets, and worked solutions, covering dependency security as well as browser security, access control, safe configuration, password storage, authentication, logging and alerting, and more. Each of its thirteen exercises comes with a [video walkthrough on YouTube](https://www.youtube.com/playlist?list=PLB4iMeqxVKQ4). The [source and teaching materials](https://github.com/sonukapoor/cve-lite-classroom) are MIT licensed so educators can adapt them for their courses.
 
 ---
 
