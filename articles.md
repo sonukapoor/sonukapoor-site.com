@@ -30,7 +30,7 @@ schema:
       about: { "@id": "https://sonukapoor.com/#person" }
     - "@type": "ItemList"
       "@id": "https://sonukapoor.com/articles/#itemlist"
-      numberOfItems: 47
+      numberOfItems: 48
       itemListElement:
         - "@type": "ListItem"
           position: 1
@@ -468,6 +468,14 @@ schema:
             author: { "@id": "https://sonukapoor.com/#person" }
             publisher: { "@type": "Organization", name: "InfoWorld" }
             url: "https://www.infoworld.com/article/4251136/your-unit-tests-are-paying-an-unnecessary-dom-tax.html"
+        - "@type": "ListItem"
+          position: 48
+          item:
+            "@type": "Article"
+            headline: "Your Angular Router Is a Consistency Boundary"
+            author: { "@id": "https://sonukapoor.com/#person" }
+            publisher: { "@type": "Organization", name: "Level Up Coding" }
+            url: "https://levelup.gitconnected.com/your-angular-router-is-a-consistency-boundary-2e24273623dc"
 ---
 
 <p class="muted">
@@ -475,6 +483,22 @@ schema:
 </p>
 
 <div class="cards">
+
+<div class="card">
+    <h3>Your Angular Router Is a Consistency Boundary</h3>
+    <p class="card-desc">
+      This article looks at Angular navigation as a boundary for keeping the URL and application state in sync as users move between routes.
+    </p>
+    <div class="card-actions">
+      <a
+        href="https://levelup.gitconnected.com/your-angular-router-is-a-consistency-boundary-2e24273623dc"
+        target="_blank"
+        rel="noopener"
+      >
+        Read →
+      </a>
+    </div>
+  </div>
 
 <div class="card">
     <h3>Your unit tests are paying an unnecessary DOM tax</h3>
