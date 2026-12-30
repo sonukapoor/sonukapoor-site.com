@@ -124,6 +124,19 @@ schema:
   </div>
 </section>
 
+<!-- MUST READ -->
+<section id="must-read" class="section">
+  <p class="eyebrow">Must read</p>
+  <h2>AI-Assisted Development Without Losing Engineering Discipline</h2>
+  <p class="muted">
+    My latest in CODE Magazine: AI changed the speed of writing code, not the responsibility for it.
+    Here is how teams keep their engineering discipline without giving up the speed.
+  </p>
+  <div class="hero-cta">
+    <a class="btn" href="https://www.codemag.com/Article/2610041/AI-Assisted-Development-Without-Losing-Engineering-Discipline" target="_blank" rel="noopener">Read in CODE Magazine</a>
+  </div>
+</section>
+
 <section class="cve-lite-feature" aria-labelledby="cve-lite-feature-title">
   <div class="cve-lite-feature-copy">
     <p class="eyebrow">Open source security</p>
